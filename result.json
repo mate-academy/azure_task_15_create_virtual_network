@@ -1,0 +1,33 @@
+{
+  "resourceGroup": "mate-azure-task-15",
+  "virtualNetwork": "todoapp",
+  "location": "germanywestcentral",
+  "addressSpace": [
+    "10.20.30.0/24"
+  ],
+  "provisioningState": "Succeeded",
+  "subnets": [
+    {
+      "name": "webservers",
+      "addressPrefix": [
+        "10.20.30.0/26"
+      ],
+      "provisioningState": "Succeeded"
+    },
+    {
+      "name": "database",
+      "addressPrefix": [
+        "10.20.30.64/26"
+      ],
+      "provisioningState": "Succeeded"
+    },
+    {
+      "name": "management",
+      "addressPrefix": [
+        "10.20.30.128/26"
+      ],
+      "provisioningState": "Succeeded"
+    }
+  ],
+  "validationOutput": "Reading config\r\nChecking if temp folder exists\r\nDownloading artifacts\r\nValidating artifacts\r\n✅ Checked if virtual network exists - OK.\r\n✅ Checked the virtual network name - OK.\r\n✅ Checked the virtual network address space - OK.\r\n✅ Checked if 3 subnets exist - OK.\r\n✅ Checked webservers subnet - OK.\r\n✅ Checked database subnet - OK.\r\n✅ Checked management subnet - OK.\r\n\r\n🥳 Congratulations! All tests passed!\r\n"
+}
